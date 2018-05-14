@@ -2,7 +2,8 @@ Welcome to the sp-study wiki!
 
 
 <SQL>
-DML
-DDL
-DCL
-TCL
+DML- select, insert, update, delete
+DDL- create, alter, drop, rename, truncate
+DCL- grant, revoke
+TCL- commit, rollback, savepoint
+
